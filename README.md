@@ -1,4 +1,10 @@
-## Hi there 👋
+## Hello!
+- I am the creator of Shoquiz.
+- Terminated from the Apple Developer Program under Section 3.2(f) of the ADP Agreement 😭
+
+[Shoquiz Website](https://shoquiz.vercel.app)
+
+[Shoquiz Website](https://shoquiz.vercel.app)
 
 <!--
 **KatSpringB/KatSpringB** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
